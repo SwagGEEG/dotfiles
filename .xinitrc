@@ -1,0 +1,12 @@
+#!/bin/sh
+export TERMINAL=alacritty
+
+if test -z "$XDG_RUNTIME_DIR"; then
+	export XDG_RUNTIME_DIR=$(mktemp -d /tmp/$(id -u)-runtime-dir.XXX)
+fi
+
+exec gentoo-pipewire-launcher &
+
+#exec dbus-launch --sh-syntax --exit-with-session dwm &
+#exec mtstatus
+exec i3 
