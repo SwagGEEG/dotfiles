@@ -1,5 +1,6 @@
 #!/bin/sh
 export TERMINAL=alacritty
+export WINIT_X11_SCALE_FACTOR=1
 
 if test -z "$XDG_RUNTIME_DIR"; then
 	export XDG_RUNTIME_DIR=$(mktemp -d /tmp/$(id -u)-runtime-dir.XXX)
