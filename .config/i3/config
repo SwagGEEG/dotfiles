@@ -10,9 +10,9 @@
 # Please see https://i3wm.org/docs/userguide.html for a complete reference!
 
 # class                 border  backgr. text    indicator child_border
-client.focused          #e25e16 #101010 #ffffff #2e9ef4   #505050
+client.focused          #e25e16 #101010 #ffffff #f49e2e   #505050
 client.focused_inactive #453000 #101010 #ffffff #484e50   #252525
-client.unfocused        #333333 #222222 #888888 #292d2e   #222222
+client.unfocused        #333333 #101010 #888888 #292d2e   #222222
 client.urgent           #2f343a #900000 #ffffff #900000   #900000
 client.placeholder      #000000 #0c0c0c #ffffff #000000   #0c0c0c
 
@@ -28,7 +28,8 @@ font pango:JetBrainsMono Nerd Font 9
 # text rendering and scalability on retina/hidpi displays (thanks to pango).
 #font pango:DejaVu Sans Mono 8
 
-exec --no-startup-id picom -b
+# picom sucks
+#exec --no-startup-id picom -b
 
 bindsym Print exec --no-startup-id flameshot gui
 bindsym $mod+Print --release exec --no-startup-id flameshot screen
@@ -76,6 +77,9 @@ bindsym $mod+d exec --no-startup-id dmenu_run
 # There also is i3-dmenu-desktop which only displays applications shipping a
 # .desktop file. It is a wrapper around dmenu, so you need that installed.
 bindsym $mod+Shift+d exec --no-startup-id i3-dmenu-desktop
+
+default_border normal 1
+default_floating_border normal 1
 
 # change focus
 bindsym $mod+h focus left

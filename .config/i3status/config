@@ -44,7 +44,7 @@ battery 0 {
         status_chr = "󱐋"
         status_bat = "󰁿"
         status_full = "󰁹"
-	status_idle = "󰁹"
+				status_idle = "󰁹"
 }
 
 battery 1 {
@@ -54,16 +54,16 @@ battery 1 {
         status_chr = "󱐋"
         status_bat = "󰁿"
         status_full = "󰁹"
-	status_idle = "󰁹"
+				status_idle = "󰁹"
 }
 
 disk "/" {
-        format = "/ %avail %percentage_used"
+        format = " / (%used/%total) %percentage_used"
 				prefix_type = "decimal"
 }
 
 disk "/home/" {
-				format = "/home/ %avail %percentage_used"
+				format = " /home/ (%used/%total) %percentage_used"
 				prefix_type = "decimal"
 }
 

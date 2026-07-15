@@ -2,8 +2,8 @@ filetype plugin on
 filetype indent on
 colorscheme pablo
 set number
-set shiftwidth=2 smarttab
-set tabstop=2
+set shiftwidth=8 smarttab
+set tabstop=8
 
 call plug#begin()
 
